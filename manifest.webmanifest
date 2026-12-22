@@ -1,1 +1,10 @@
-{"name":"ASTRA PAPER LAB","short_name":"ASTRA","start_url":"./","display":"standalone","background_color":"#080b12","theme_color":"#080b12","description":"Multi-agent paper trading simulator"}
+{
+  "name": "ASTRA PAPER LAB",
+  "short_name": "ASTRA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
+  "description": "Educational multi-agent paper trading simulator"
+}
