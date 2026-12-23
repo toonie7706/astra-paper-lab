@@ -1,10 +1,1 @@
-{
-  "name": "ASTRA PAPER LAB",
-  "short_name": "ASTRA",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#080b12",
-  "theme_color": "#080b12",
-  "description": "Educational multi-agent paper trading simulator"
-}
+{"name":"ASTRA PAPER LAB OFFLINE","short_name":"ASTRA OFFLINE","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#080d16","theme_color":"#080d16","description":"Completely offline synthetic AUD paper-trading simulator"}
